@@ -201,3 +201,32 @@ details p { color: var(--muted); padding-bottom: 16px; padding-right: 24px; }
 .review-stories ul {list-style:none;padding:0;margin:0;}
 .review-stories li {padding:18px 20px;background:#fcfdf8;border-left:3px solid #799782;margin-bottom:10px;}
 @media(max-width:680px){.review-layout{grid-template-columns:1fr;gap:18px}.hero-art{border-top-left-radius:26%}.ingredients{gap:16px}.ingredient{padding-block:17px;}}
+
+.product-video {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 15rem);
+  align-items: center;
+  gap: clamp(1.25rem, 4vw, 3rem);
+  margin: 2rem 0;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  background: var(--paper);
+  border-radius: 1.25rem;
+}
+.product-video figure { margin: 0; }
+.product-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 480 / 854;
+  background: var(--ink);
+  border-radius: 0.75rem;
+}
+.product-video figcaption {
+  margin-top: 0.5rem;
+  color: var(--muted);
+  text-align: center;
+}
+@media (max-width: 620px) {
+  .product-video { grid-template-columns: 1fr; }
+  .product-video figure { width: min(100%, 15rem); margin-inline: auto; }
+}
