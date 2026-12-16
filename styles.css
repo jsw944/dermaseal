@@ -230,3 +230,6 @@ details p { color: var(--muted); padding-bottom: 16px; padding-right: 24px; }
   .product-video { grid-template-columns: 1fr; }
   .product-video figure { width: min(100%, 20rem); margin-inline: auto; }
 }
+@media (min-width: 900px) {
+  .product-video { grid-template-columns: minmax(0, 1fr) minmax(0, 26rem); }
+}
